@@ -1,1 +1,51 @@
-/* Add your styles here */
+/* Euribor Tracker Custom Styles */
+
+/* Dashboard rate cards */
+.dashboard-view .rate-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dashboard-view .rate-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--lumo-box-shadow-m);
+}
+
+/* Charts view */
+.euribor-charts-view vaadin-chart {
+    border-radius: var(--lumo-border-radius-l);
+    background: var(--lumo-base-color);
+}
+
+/* Calculator view */
+.mortgage-calculator-view .result-card {
+    text-align: center;
+}
+
+/* Scenario comparison */
+.scenario-comparison-view .scenario-panel {
+    transition: box-shadow 0.2s ease;
+}
+
+.scenario-comparison-view .scenario-panel:hover {
+    box-shadow: var(--lumo-box-shadow-s);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .dashboard-view,
+    .euribor-charts-view,
+    .mortgage-calculator-view,
+    .scenario-comparison-view {
+        padding: var(--lumo-space-s);
+    }
+}
+
+/* Grid styling */
+vaadin-grid {
+    border-radius: var(--lumo-border-radius-m);
+}
+
+/* Button improvements */
+vaadin-button[theme~="primary"] {
+    font-weight: 600;
+}
